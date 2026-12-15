@@ -4,9 +4,9 @@
 
 | metric | value |
 |---|---|
-| chapters | 12 |
-| blocks | 3173 |
-| source → extracted chars | 1,409,995 → 1,414,231 (-0.3% lost) |
+| chapters | 14 |
+| blocks | 787 |
+| source → extracted chars | 1,409,566 → 1,414,165 (0.0% lost) |
 | print page markers | 2 |
 | footnote refs / bodies | 0 / 0 |
 
@@ -16,8 +16,8 @@
 
 ## Warnings (2)
 
-- 41 paragraph(s) shorter than 12 chars — check for fragments
-- 1 chapter(s) with <=2 blocks
+- 5 paragraph(s) shorter than 12 chars — check for fragments
+- 3 chapter(s) with <=2 blocks
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
